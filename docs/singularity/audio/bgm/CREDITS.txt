@@ -1,0 +1,20 @@
+더블 싱귤래리티 · 음악 및 음향 출처
+
+“The Hive” — Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100711
+70–202.5초 구간을 8초 크로스페이드로 편집한 루프
+
+“Spacial Harvest” — Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100653
+27.5–635.5초 구간을 10초 크로스페이드로 편집한 루프
+
+“With These Hands” — Scott Buckley (www.scottbuckley.com.au)
+https://www.scottbuckley.com.au/library/with-these-hands/
+전체 음원 사용
+
+세 곡은 CC BY 4.0으로 배포되며 게임 진행에 따라 음량, 전환 및 필터를 적용합니다.
+https://creativecommons.org/licenses/by/4.0/
+
+실험실 환경음은 환풍기, 공기 흐름과 전기 잡음을 합성한 루프입니다.
+
+유리 파손 효과음의 출처와 편집 내역은 ../sfx/glassBreak.txt에 있습니다.

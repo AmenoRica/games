@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Games · AmenoRica</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101116;color:#f5f2ee;font-family:system-ui,sans-serif}
+main{width:min(90%,880px);margin:clamp(40px,11vh,120px) auto}
+h1{font-size:clamp(36px,7vw,68px);letter-spacing:-.055em;margin:0 0 .55em}
+a{display:block;position:relative;overflow:hidden;border-radius:18px;color:inherit;text-decoration:none;background:radial-gradient(ellipse at 68% 52%,#513544,#222332 48%,#181a23 80%);border:1px solid #ffffff20}
+svg{display:block;width:100%;min-height:240px}
+footer{display:flex;justify-content:space-between;align-items:center;padding:24px;background:#191b23;font-size:clamp(19px,4vw,26px);font-weight:650;letter-spacing:-.04em}
+a:hover,a:focus-visible{border-color:#ffbf9d}
+</style>
+<main>
+<h1>Games</h1>
+<a href="./singularity/">
+<svg viewBox="0 0 880 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="11"/></filter>
+<g id="orbit" fill="none" stroke="currentColor">
+<ellipse rx="245" ry="49" transform="rotate(-17)"/>
+<ellipse rx="260" ry="41" transform="rotate(-12)" opacity=".4"/>
+<circle r="77" stroke-width="14" filter="url(#glow)"/>
+<circle r="76" stroke-width="3" fill="#101116"/>
+<path d="M-232 78 Q-173 103 83 23 T233 -76" stroke-width="2"/>
+</g>
+</defs>
+<use href="#orbit" x="325" y="193" color="#a5dfff"/>
+<use href="#orbit" x="555" y="137" color="#ffc198" transform="rotate(180 555 137)"/>
+</svg>
+<footer>더블 싱귤래리티<span aria-hidden="true">→</span></footer>
+</a>
+</main>
+</html>

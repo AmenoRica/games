@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1247" viewBox="0 0 1920 1247">
+  <defs>
+    <radialGradient id="room">
+      <stop stop-color="#a7ddd9"/><stop offset=".39" stop-color="#55899b"/>
+      <stop offset=".75" stop-color="#23384d"/><stop offset="1" stop-color="#0b101c"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-200%" width="200%" height="500%">
+      <feGaussianBlur stdDeviation="21"/>
+    </filter>
+    <path id="tube" d="M0 177 H590 C940 177 947 318 1152 318 S1390 177 1780 177 H2100"/>
+    <pattern id="slots" width="17" height="25" patternUnits="userSpaceOnUse">
+      <rect width="10" height="23" fill="#080f1a"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1247" fill="#090d15"/>
+  <ellipse cx="1152" cy="614" rx="765" ry="712" fill="url(#room)"/>
+  <g fill="none" stroke="#0a1b2d" opacity=".65">
+    <path d="M400 330 C900 330 961 428 1152 428 S1420 330 1920 330 M400 780 Q1152 718 1920 780 M400 806 Q1152 744 1920 806" stroke-width="4"/>
+    <path d="M805 0 Q1076 620 805 1247 M1499 0 Q1228 620 1499 1247" stroke-width="16"/>
+    <path d="M830 0 Q1101 620 830 1247 M1474 0 Q1203 620 1474 1247 M655 0 Q794 620 655 1247 M1649 0 Q1510 620 1649 1247" stroke-width="4"/>
+    <use href="#tube" stroke-width="76"/>
+  </g>
+  <rect x="1000" y="96" width="304" height="23" fill="url(#slots)" opacity=".5"/>
+  <g fill="none" stroke="#aeffff" opacity=".33">
+    <use href="#tube" stroke-width="44" filter="url(#glow)" opacity=".78"/>
+    <use href="#tube" stroke-width="12"/>
+    <use href="#tube" stroke-width="4" transform="translate(0 -15)" opacity=".6"/>
+  </g>
+  <path d="M800 0 Q1152 410 1504 0" fill="none" stroke="#98d4ed" opacity=".22" stroke-width="3"/>
+</svg>
